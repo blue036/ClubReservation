@@ -1,64 +1,34 @@
 package com.club.dto;
 
 public class UserDTO {
-    private int userId;
-    private String username;
-    private String password;
+    private int user_id;
     private String name;
+    private String email;
+    private String pw_hash;
     private String role;
+    private int is_active;
+    private String created_at;
 
     public UserDTO() {}
 
-    public UserDTO(int userId, String username, String password, String name, String role) {
-        this.userId = userId;
-        this.username = username;
-        this.password = password;
-        this.name = name;
-        this.role = role;
-    }
+    public int getUser_id() { return user_id; }
+    public void setUser_id(int user_id) { this.user_id = user_id; }
 
-    public int getUserId() {
-        return userId;
-    }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
 
-    public void setUserId(int userId) {
-        this.userId = userId;
-    }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
 
-    public String getUsername() {
-        return username;
-    }
+    public String getPw_hash() { return pw_hash; }
+    public void setPw_hash(String pw_hash) { this.pw_hash = pw_hash; }
 
-    public void setUsername(String username) {
-        this.username = username;
-    }
+    public String getRole() { return role; }
+    public void setRole(String role) { this.role = role; }
 
-    public String getPassword() {
-        return password;
-    }
+    public int getIs_active() { return is_active; }
+    public void setIs_active(int is_active) { this.is_active = is_active; }
 
-    public void setPassword(String password) {
-        this.password = password;
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
-    }
-
-    public String getRole() {
-        return role;
-    }
-
-    public void setRole(String role) {
-        this.role = role;
-    }
-
-    @Override
-    public String toString() {
-        return "UserDTO [userId=" + userId + ", username=" + username + ", name=" + name + ", role=" + role + "]";
-    }
+    public String getCreated_at() { return created_at; }
+    public void setCreated_at(String created_at) { this.created_at = created_at; }
 }
